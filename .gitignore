@@ -1,0 +1,10 @@
+# Compiled files
+*.o
+a.out
+
+# Program name
+genetic-analyzer
+
+# System and editor files
+.DS_Store
+.vscode/
